@@ -1,0 +1,8 @@
+services:
+  app:
+    image: trashapplatest
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    # EC2 settings
+    # volumes: - /home/admin/.aws:/root/.aws:ro

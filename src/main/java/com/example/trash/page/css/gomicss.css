@@ -1,0 +1,29 @@
+body {
+    background-color: #f0f0f0; /* 薄いグレーの背景色 */
+    /* または */
+    /* background-color: rgb(240, 240, 240); */
+    /* background-color: lightblue; */
+}
+
+html {
+    font-size: 18px; /* 基本フォントサイズを18pxに設定 */
+}
+
+body {
+    font-size: 1em; /* body要素のフォントサイズをhtmlのフォントサイズに合わせる */
+    /* または直接ピクセル指定も可能 */
+    /* font-size: 16px; */
+}
+
+/* 全てのVaadinコンポーネント内のテキストに影響を与える可能性 */
+vaadin-text-field { /* 例: テキストフィールドのルート要素 */
+    font-size: 1.2em;
+}
+
+/*h1 {*/
+/*    font-size: 2.5em; !* h1要素のフォントサイズ *!*/
+/*}*/
+
+/*p {*/
+/*    font-size: 1.1em; !* p要素のフォントサイズ *!*/
+/*}*/
